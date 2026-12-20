@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Splitter</title>
+  <link rel="stylesheet" href="_hub/hub.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="icon.svg" alt="" width="40" height="40">
+    <div>
+      <h1>Splitter</h1>
+      <p class="hub-muted">Split a secret into parts, so only enough of them together can rebuild it.</p>
+    </div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab on" data-tab="split">Split a secret</button>
+    <button class="tab" data-tab="rebuild">Rebuild</button>
+  </div>
+
+  <!-- Split -->
+  <section class="hub-card pane" data-pane="split">
+    <label for="secret">Secret to split</label>
+    <textarea id="secret" rows="3" autocomplete="off" spellcheck="false" placeholder="A recovery phrase, or any secret up to 1024 characters"></textarea>
+    <p id="hint" class="hub-muted small"></p>
+
+    <div class="nums">
+      <label>Parts to make
+        <select id="n"></select>
+      </label>
+      <label>Parts needed to rebuild it
+        <select id="k"></select>
+      </label>
+    </div>
+    <p id="explain" class="small"></p>
+
+    <div class="row">
+      <button id="split" class="hub-primary">Split</button>
+      <button id="clear">Clear</button>
+    </div>
+    <p id="split-status" class="status"></p>
+
+    <div id="out" class="hidden">
+      <div class="note">
+        <strong>Before you rely on it:</strong> save or write down every part, then rebuild your secret from <span class="kk"></span> of them in the Rebuild tab.
+        Keep the parts in different places, and never keep <span class="kk"></span> of them together.
+        Splitter doesn't keep your secret or the parts, so once you close it they're gone.
+      </div>
+      <div id="parts"></div>
+    </div>
+  </section>
+
+  <!-- Rebuild -->
+  <section class="hub-card pane hidden" data-pane="rebuild">
+    <p class="hub-muted">Add parts from the same split. Type or paste them below, one per line, or choose a file: a part saved as text, or a picture of a part's QR code.</p>
+    <textarea id="in" rows="3" autocomplete="off" spellcheck="false" placeholder="SP1-..."></textarea>
+    <div class="row">
+      <button id="add" class="hub-primary">Add</button>
+      <button id="add-file">Choose a file</button>
+      <button id="reset">Start again</button>
+    </div>
+    <p id="add-status" class="status"></p>
+    <ul id="have"></ul>
+    <p id="progress" class="small"></p>
+
+    <div id="result" class="hidden">
+      <h3>Your secret</h3>
+      <pre id="secret-out"></pre>
+      <div class="row">
+        <button id="show">Show</button>
+        <button id="copy">Copy</button>
+        <span id="copied" class="copied"></span>
+      </div>
+      <p id="extra" class="status"></p>
+    </div>
+  </section>
+
+  <p class="hub-muted small foot">Everything happens on your computer. Your secret and its parts are never saved or sent anywhere.</p>
+
+  <script src="_hub/hub.js"></script>
+  <script src="qrcode.js"></script>
+  <script src="jsQR.js"></script>
+  <script src="shamir.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

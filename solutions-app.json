@@ -1,0 +1,9 @@
+{
+  "name": "Splitter",
+  "description": "Split a recovery phrase or other secret into parts, so any few of them can rebuild it and fewer show nothing.",
+  "version": "1.0.0",
+  "author": "Project Solutions",
+  "entry": "index.html",
+  "icon": "icon.svg",
+  "permissions": ["files"]
+}

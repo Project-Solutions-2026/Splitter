@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="24 20 66 66">
+  <!-- Splitter mark: the family face torn into two pieces, and a sparkle. -->
+  <defs>
+    <clipPath id="l"><path d="M20,26 L55,26 L51,38 L57,48 L51,58 L57,68 L52,86 L20,86 Z"/></clipPath>
+    <clipPath id="r"><path d="M58,26 L54,38 L60,48 L54,58 L60,68 L55,86 L90,86 L90,26 Z"/></clipPath>
+    <g id="f">
+      <rect x="28" y="30" width="52" height="52" rx="11" fill="#FFC94D"/>
+      <circle cx="43" cy="51" r="3.2" fill="#15161C"/>
+      <path d="M62,51.5 L70,48.7" stroke="#15161C" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M41,62 Q54,73 68,61" fill="none" stroke="#15161C" stroke-width="3.8" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#f" clip-path="url(#l)" transform="translate(-1.5,1.5)"/>
+  <use href="#f" clip-path="url(#r)" transform="translate(1.5,-1.5)"/>
+  <path d="M84,22 l2.4,6.4 l6.4,2.4 l-6.4,2.4 l-2.4,6.4 l-2.4,-6.4 l-6.4,-2.4 l6.4,-2.4 Z" fill="#FFE7B0"/>
+</svg>

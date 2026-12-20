@@ -1,0 +1,44 @@
+body { padding: 22px; max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+header { display: flex; gap: 14px; align-items: center; }
+header h1 { margin: 0; font-size: 22px; }
+header p { margin: 2px 0 0; }
+.hidden { display: none !important; }
+.small { font-size: 12.5px; line-height: 1.5; margin: 0; }
+.tabs { display: flex; gap: 6px; }
+.tab { flex: 1; }
+.tab.on { border-color: var(--hub-yellow); color: var(--hub-yellow); }
+.pane { display: flex; flex-direction: column; gap: 10px; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+label { font-size: 13px; color: var(--hub-muted); display: block; }
+textarea { width: 100%; resize: vertical; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 14px; }
+select { -webkit-appearance: none; appearance: none; padding-right: 32px; cursor: pointer; margin-top: 4px; width: 100%;
+  background: var(--hub-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23a4a6b2' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 12px center; }
+.nums { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+.status { min-height: 1.2em; margin: 0; font-size: 13.5px; }
+.status.ok { color: var(--hub-mint); }
+.status.bad { color: var(--hub-red); }
+.note { font-size: 13.5px; line-height: 1.55; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--hub-line); background: var(--hub-panel2); }
+
+#parts { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.part { border: 1px solid var(--hub-line); border-radius: 10px; padding: 10px 12px; background: var(--hub-bg); display: flex; flex-direction: column; gap: 8px; }
+.part h4 { margin: 0; font-size: 14.5px; display: flex; justify-content: space-between; gap: 10px; }
+.part h4 span { color: var(--hub-muted); font-weight: normal; font-size: 13px; }
+.code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 13px; line-height: 1.55; word-break: break-all; user-select: all; }
+.part .row button { padding: 6px 12px; font-size: 13.5px; }
+.copied { color: var(--hub-mint); font-size: 13.5px; }
+
+#have { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+#have li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 7px 10px; border: 1px solid var(--hub-line); border-radius: 8px; font-size: 14px; }
+#have li button { padding: 3px 10px; font-size: 13px; }
+#have li .hub-muted { font-size: 13px; }
+#progress { font-size: 13.5px; }
+
+#result h3 { margin: 6px 0 0; font-size: 16px; }
+#secret-out { white-space: pre-wrap; word-break: break-word; background: var(--hub-bg); border: 1px solid var(--hub-line); border-radius: 10px; padding: 12px 14px; margin: 0; font-size: 14.5px; max-height: 240px; overflow: auto; }
+#secret-out.masked { color: var(--hub-muted); letter-spacing: 1px; }
+.foot { margin-top: 2px; }
+
+@media (max-width: 600px) { .nums { grid-template-columns: 1fr; } }
+.pane > p { margin: 0; }
+#have:empty, #progress:empty, #add-status:empty, #extra:empty { display: none; }
