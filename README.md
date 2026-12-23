@@ -6,6 +6,16 @@ Split a recovery phrase, or any other secret, into parts. Any few of them togeth
 
 A recovery phrase written on one piece of paper has two problems: anyone who finds it can take everything, and if it's lost or burnt, so is everything. Splitter fixes both. Split it into 5 parts so that any 3 rebuild it, and keep the parts in different places. Someone who finds one or two parts learns nothing, and you can lose up to two parts and still get it back.
 
+## Videos
+
+How to use it (1 min 5 s):
+
+https://github.com/user-attachments/assets/f1a453ae-15bd-4061-912a-0567fc11273d
+
+Promo (32 s):
+
+https://github.com/user-attachments/assets/5290019c-b316-4de8-a6a4-a35947d3a962
+
 ## Install it
 
 You need Solutions Hub 0.3 or newer. In the hub, go to Home, Community app, Add from GitHub, and paste:
